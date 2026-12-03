@@ -86,9 +86,6 @@ def tampilkan_menu():
                 "Gunakan menu **Tambah Film** untuk menyimpan data, dan "
                 "**Lihat Data** untuk menampilkannya."
             )
-        
-        st.subheader("Ini musik biar nggak sepi")
-        st.audio("https://www.youtube.com/watch?v=MdKdaKysXPQ", autoplay=True, loop=True)
 
     # TAMBAH FILM
     elif pilihan == "Tambah Film":
